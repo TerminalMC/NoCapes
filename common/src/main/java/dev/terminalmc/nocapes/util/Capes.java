@@ -31,6 +31,8 @@ public class Capes {
         print(f"https://textures.minecraft.net/texture/{hashlib.sha256(file.read()).hexdigest()}")
      */
     public static final String[] CAPES = {
+            // Snow Golem
+            "8ceca07cadf7ab8ece2cb9506f440ea3c69c28f6e0aec1c01b7c0e995ab40295",
             // Aurora
             "7c418dfbd37412a55e9f1425c9807a591ad10cf71b1edb576a587be9114c277f",
             // Twisted
