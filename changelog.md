@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.102.2
+
+- Added Snow Golem cape (rfin0) (#3)
+
 ## 1.102.1
 
 - Added Hero, Twisted and Aurora capes (rfin0) (#2)
