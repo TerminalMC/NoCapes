@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.104.1
+
+- Added Snow Golem cape (rfin0) (#3)
+
 ## 1.104.0
 
 - Updated to mc26.3
