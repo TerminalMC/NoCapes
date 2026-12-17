@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.104.2
+
+- Added support for 26.4.x
+
 ## 1.104.1
 
 - Added Snow Golem cape (rfin0) (#3)
