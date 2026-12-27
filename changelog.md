@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.103.3
+
+- Added Pounce, Cold Shoulder, Winter Wings and Avalanche capes (rfin0) (#4)
+
 ## 1.103.2
 
 - Added Snow Golem cape (rfin0) (#3)
