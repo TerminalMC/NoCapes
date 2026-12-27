@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.102.4
+
+- Updated credits
+
 ## 1.102.3
 
 - Added Pounce, Cold Shoulder, Winter Wings and Avalanche capes (rfin0) (#4)
