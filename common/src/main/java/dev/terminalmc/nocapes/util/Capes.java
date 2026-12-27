@@ -31,6 +31,14 @@ public class Capes {
         print(f"https://textures.minecraft.net/texture/{hashlib.sha256(file.read()).hexdigest()}")
      */
     public static final String[] CAPES = {
+            // Avalanche
+            "c275a6908ba69d659dbe4bfbb238d976b49f466c5147942a14c1b11e3360f77a",
+            // Winter Wings
+            "1c4803aeca9de2a7a493a400313d084db932e2a5f512461cbc2e5586850b55a0",
+            // Cold Shoulder
+            "55032453be4d78f15d16b12c39147fbf904a25c026e977173eb16d095d81eb9b",
+            // Pounce
+            "68132f1cd400305b4f8e96657cafb8b3449aefd22cb543061a9854c80a9b51e0",
             // Snow Golem
             "8ceca07cadf7ab8ece2cb9506f440ea3c69c28f6e0aec1c01b7c0e995ab40295",
             // Aurora
