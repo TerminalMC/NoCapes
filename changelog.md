@@ -2,6 +2,7 @@
 
 ## 1.102.4
 
+- Updated cape order to new indicated rarity
 - Updated credits
 
 ## 1.102.3
