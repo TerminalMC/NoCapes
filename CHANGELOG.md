@@ -1,0 +1,81 @@
+# Changelog
+
+This project uses the versioning scheme `<major>.<minecraft>.<minor>[-<pre>.<build>]`,
+according to the following rules:
+
+- `major` is incremented on backwards-incompatible API changes, or major feature changes under the
+  project owner's interpretation of the word.
+- `minecraft` denotes the Minecraft version that the release is built against, and is initialized to
+  `1` for Minecraft `v1.0.0` and incremented by `1` for each release version thereafter.
+- `minor` is initialized to `0` on the first release for any Minecraft version, is reset to `0` when
+  `major` is incremented, and is incremented by `1` on any other change.
+- `-<pre>.build` is used to indicate that a version should be considered less stable and less
+  well-tested than normal. Valid values for `pre` are `alpha`, `beta`, `pre` and `rc`. `build` is
+  reset to `1` when starting or changing `pre`, and is incremented by `1` on each release.
+
+Unreleased changes should be listed in the "Unreleased" changelog entry. Immediately prior to a
+release, the "Unreleased" header should be replaced with the release version and the release date
+(UTC), and a new "Unreleased" entry should be created above the renamed entry.
+
+Each changelog entry should be populated with entries in the following order:
+
+- Security updates, in any form.
+- Minecraft target version updates, in the form "Updated to mc\<version>"
+- Additions, in the form "Added \<feature>".
+- Changes, in any form (e.g., "\<feature> now \<new behavior>").
+- Deprecations, in the form "Deprecated \<API surface>".
+- Removals, in the form "Removed \<feature>".
+- Fixes, in the form "Fixed an issue \<causing> \<problem description>".
+- Translation updates, in the form "Updated \<language> translation".
+
+Additional notes:
+
+- The first line of a changelist entry should be a concise, single-sentence summary. If additional
+  information is to be provided, nested bullets should be used.
+- If a changelist entry is associated with an external contribution, the contributor's username and
+  the contribution number in parentheses should be appended to the summary.
+  - e.g., "Added an option to do something (someone) (#23)."
+- If a changelist entry is associated with a ticket, the ticket number in parentheses should be
+  appended to the summary.
+  - e.g., "Fixed an issue causing entities to disappear (#45)."
+- The changelog entry for the first beta release following an alpha series, and for the first full
+  release following an alpha/beta series, should include two top-level bullets: "Changes since last
+  \<alpha|beta>" and "Changes since last full release".
+- If a release is yanked, the changelog entry should not be removed but should have "[YANKED]"
+  appended to the header.
+
+___
+
+## Unreleased
+
+
+
+## 1.104.4 [2026-12-28]
+
+- Updated cape order to new indicated rarity
+- Updated credits
+
+## 1.104.3
+
+- Added Pounce, Cold Shoulder, Winter Wings and Avalanche capes (rfin0) (#4)
+
+## 1.104.2
+
+- Added support for 26.4.x
+
+## 1.104.1
+
+- Added Snow Golem cape (rfin0) (#3)
+
+## 1.104.0
+
+- Updated to mc26.3
+
+## 1.103.1
+
+- Added Hero, Twisted and Aurora capes (rfin0) (#2)
+- Added Russian translation (rfin0) (#2)
+
+## 1.103.0
+
+- Updated to mc26.2
